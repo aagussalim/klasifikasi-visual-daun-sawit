@@ -1,8 +1,8 @@
 streamlit>=1.40,<2
-tensorflow-cpu==2.20.0
-keras==3.15.1
+tensorflow-cpu==2.22.1
+keras>=3.12,<4
 numpy>=1.26,<2; python_version < "3.13"
-numpy>=2.1,<2.2; python_version >= "3.13"
-pandas>=2.2,<3
-Pillow>=10,<12
+numpy>=2.4.6,<2.5; python_version >= "3.13"
+pandas>=2.2.3,<3
+Pillow>=11,<13
 gdown>=5.2,<6
