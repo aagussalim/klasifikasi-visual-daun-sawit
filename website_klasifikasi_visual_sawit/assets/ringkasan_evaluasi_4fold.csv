@@ -1,0 +1,2 @@
+jumlah_foto_sumber_berlabel,jumlah_fold,oof_accuracy,oof_accuracy_persen,oof_balanced_accuracy,mean_train_accuracy_sumber,mean_validation_accuracy_sumber,mean_validation_balanced_accuracy,recall_hijau,recall_pucat_kering,threshold_tetap,catatan
+18,4,0.9444444444444444,94.44,0.875,0.9436813186813187,0.9375,0.875,1.0,0.75,0.5,OOF 4-fold per foto sumber; label visual sementara; bukan verifikasi umur biologis frond.
